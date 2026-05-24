@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Układ strony</h1>
+    <h2>Semantyczne znaczniki układu</h2>
+    <p>HTML udostępnia specjalne znaczniki do budowania struktury strony. Każdy z nich ma swoje znaczenie i mówi przeglądarce oraz wyszukiwarkom co znajduje się w danym miejscu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;header&gt;  — nagłówek strony, logo, menu główne
+&lt;nav&gt;     — nawigacja, linki do podstron
+&lt;main&gt;    — główna treść strony (tylko jeden na stronie)
+&lt;aside&gt;   — treść poboczna, sidebar, reklamy
+&lt;article&gt; — samodzielna treść np. wpis blogowy
+&lt;section&gt; — sekcja tematyczna strony
+&lt;footer&gt;  — stopka strony, prawa autorskie
+        </code></pre>
+    </div>
+
+    <br>
+    <h2>Czym jest właściwość float?</h2>
+    <p>Float to właściwość CSS która "wypycha" element na lewą lub prawą stronę, pozwalając innym elementom opływać go z boku. Wartości to <strong>left</strong> lub <strong>right</strong>. Aby wyczyścić float i wrócić do normalnego układu używamy <strong>clear: both</strong>.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;style&gt;
+    .lewo  { float: left; }
+    .prawo { float: right; }
+    .czysc { clear: both; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class="lewo"&gt;Idę w lewo&lt;/div&gt;
+&lt;div class="prawo"&gt;Idę w prawo&lt;/div&gt;
+&lt;div class="czysc"&gt;&lt;/div&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <div style="float:left; background:#1a1a2e; color:white; padding:10px; border-radius:6px;">Idę w lewo</div>
+        <div style="float:right; background:#1a1a2e; color:white; padding:10px; border-radius:6px;">Idę w prawo</div>
+        <div style="clear:both;"></div>
+    </div>
+
+    <br>
+    <h2>Układ strony z float</h2>
+    <p>Używając float możemy zbudować klasyczny układ strony z bocznym panelem. Poniżej układ: header na górze, aside + main + article w środku, footer na dole.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;style&gt;
+    header, footer {
+        background: #1a1a2e;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+    aside {
+        float: left;
+        width: 20%;
+        background: #2e2e5e;
+        color: white;
+        padding: 15px;
+    }
+    main {
+        float: left;
+        width: 60%;
+        background: #f0f0f0;
+        padding: 15px;
+    }
+    article {
+        float: left;
+        width: 20%;
+        background: #d0d0e8;
+        padding: 15px;
+    }
+    footer { clear: both; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;Header&lt;/header&gt;
+&lt;aside&gt;Aside&lt;/aside&gt;
+&lt;main&gt;Main&lt;/main&gt;
+&lt;article&gt;Article&lt;/article&gt;
+&lt;footer&gt;Footer&lt;/footer&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod" style="padding:0;">
+        <div style="background:#43438a; color:white; padding:15px; text-align:center; border-radius:8px 8px 0 0;">Header</div>
+        <div style="overflow:hidden;">
+            <div style="float:left; width:20%; background:#2c2c5e; color:white; padding:15px; box-sizing:border-box; min-height:80px;">Aside</div>
+            <div style="float:left; width:55%; background:#f0f0f0; padding:15px; box-sizing:border-box; min-height:80px;">Main</div>
+            <div style="float:left; width:25%; background:#d0d0e8; padding:15px; box-sizing:border-box; min-height:80px;">Article</div>
+        </div>
+        <div style="clear:both;"></div>
+        <div style="background:#43438a; color:white; padding:15px; text-align:center; border-radius:0 0 8px 8px;">Footer</div>
+    </div>
+
+    <br>
+<h2>Drugi przykład układu — section i main</h2>
+<p>Poniżej układ z dwoma kolumnami:Na górze header, potem 2 kolumny węższa - section(35%) i szersza - main(65%), na dole footer</p>
+
+<div class="kod">
+    <pre><code>
+&lt;style&gt;
+    header, footer {
+        background: #1a1a2e;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+    section {
+        float: left;
+        width: 35%;
+        background: #2e2e5e;
+        color: white;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    main {
+        float: left;
+        width: 65%;
+        background: #f0f0f0;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .czysc { clear: both; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;Header&lt;/header&gt;
+&lt;section&gt;Section (35%)&lt;/section&gt;
+&lt;main&gt;Main (65%)&lt;/main&gt;
+&lt;div class="czysc"&gt;&lt;/div&gt;
+&lt;footer&gt;Footer&lt;/footer&gt;
+    </code></pre>
+</div>
+<br>
+<div class="kod" style="padding:0;">
+    <div style="background:#43438a; color:white; padding:15px; text-align:center; border-radius:8px 8px 0 0;">Header</div>
+    <div style="overflow:hidden;">
+        <div style="float:left; width:35%; background:#2c2c5e; color:white; padding:15px; box-sizing:border-box; min-height:80px;">Section (35%)</div>
+        <div style="float:left; width:65%; background:#f0f0f0; padding:15px; box-sizing:border-box; min-height:80px;">Main (65%)</div>
+    </div>
+    <div style="clear:both;"></div>
+    <div style="background:#43438a; color:white; padding:15px; text-align:center; border-radius:0 0 8px 8px;">Footer</div>
+</div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

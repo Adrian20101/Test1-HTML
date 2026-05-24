@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Input i Label</h1>
+    <h2>Czym jest &lt;input&gt;?</h2>
+    <p>Znacznik pojedyńczy służący do pobierania danych od użytkownika. Jego wygląd i zachowanie zależy od atrybutu <code>type</code> - może być polem tekstowym, checkboxem, przyciskiem, polem daty ...</p>
+
+        <h2>Typy inputów</h2>
+<div class="kod">
+    <ul style="padding-left:20px;">
+        <li style="list-style-type:inherit;"><code>type="text"</code> - podstawowe pole tekstowe na jedną linię</li>
+        <li style="list-style-type:inherit;"><code>type="email"</code> - pole na adres email, sprawdza czy zawiera @</li>
+        <li style="list-style-type:inherit;"><code>type="password"</code> - pole tekstowe ukrywające wpisywane znaki</li>
+        <li style="list-style-type:inherit;"><code>type="number"</code> - pole tylko na liczby, ze strzałkami góra/dół</li>
+        <li style="list-style-type:inherit;"><code>type="tel"</code> - pole na numer telefonu, na mobile otwiera klawiaturę numeryczną</li>
+        <li style="list-style-type:inherit;"><code>type="url"</code> - pole na adres strony internetowej, sprawdza format</li>
+        <li style="list-style-type:inherit;"><code>type="search"</code> - pole wyszukiwania, ma przycisk X do czyszczenia</li>
+        <li style="list-style-type:inherit;"><code>type="date"</code> - kalendarz do wyboru daty</li>
+        <li style="list-style-type:inherit;"><code>type="time"</code> - pole do wyboru godziny i minut</li>
+        <li style="list-style-type:inherit;"><code>type="datetime-local"</code> - pole do wyboru daty i godziny jednocześnie</li>
+        <li style="list-style-type:inherit;"><code>type="month"</code> - pole do wyboru miesiąca i roku</li>
+        <li style="list-style-type:inherit;"><code>type="week"</code> - pole do wyboru numeru tygodnia w roku</li>
+        <li style="list-style-type:inherit;"><code>type="range"</code> - suwak do wyboru wartości z przedziału</li>
+        <li style="list-style-type:inherit;"><code>type="color"</code> - otwiera paletę kolorów do wyboru</li>
+        <li style="list-style-type:inherit;"><code>type="checkbox"</code> - pole wyboru które można zaznaczyć lub odznaczać</li>
+        <li style="list-style-type:inherit;"><code>type="radio"</code> - pole wyboru gdzie można wybrać tylko jedną opcję z grupy</li>
+        <li style="list-style-type:inherit;"><code>type="file"</code> - otwiera okno wyboru pliku z dysku</li>
+        <li style="list-style-type:inherit;"><code>type="hidden"</code> - niewidoczne pole przechowujące dane wysyłane z formularzem</li>
+        <li style="list-style-type:inherit;"><code>type="submit"</code> - przycisk wysyłający dane formularza</li>
+        <li style="list-style-type:inherit;"><code>type="reset"</code> - przycisk czyszczący wszystkie pola formularza</li>
+        <li style="list-style-type:inherit;"><code>type="button"</code> - zwykły przycisk bez domyślnego działania</li>
+        <li style="list-style-type:inherit;"><code>type="image"</code> - przycisk submit w formie obrazka</li>
+    </ul>
+</div>
+<br>
+<div class="kod" style="display:flex; flex-direction:column; gap:10px;">
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">text:</label>
+        <input type="text" placeholder="pole tekstowe" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">email:</label>
+        <input type="email" placeholder="adres@email.pl" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">password:</label>
+        <input type="password" placeholder="hasło" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">number:</label>
+        <input type="number" placeholder="0" style="padding:6px; border:1px solid #ccc; border-radius:4px; width:100px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">tel:</label>
+        <input type="tel" placeholder="123-456-789" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">url:</label>
+        <input type="url" placeholder="https://strona.pl" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">search:</label>
+        <input type="search" placeholder="szukaj..." style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">date:</label>
+        <input type="date" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">time:</label>
+        <input type="time" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">datetime-local:</label>
+        <input type="datetime-local" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">month:</label>
+        <input type="month" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">week:</label>
+        <input type="week" style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">range:</label>
+        <input type="range" style="width:200px;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">color:</label>
+        <input type="color" style="width:50px; height:35px; border:none; cursor:pointer;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">checkbox:</label>
+        <input type="checkbox">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">radio:</label>
+        <input type="radio" name="przyklad"> Opcja 1
+        <input type="radio" name="przyklad"> Opcja 2
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">file:</label>
+        <input type="file">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">submit:</label>
+        <input type="submit" value="Wyślij" style="padding:6px 14px; background:#1a1a2e; color:white; border:none; border-radius:4px; cursor:pointer;">
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+        <label style="width:160px;">reset:</label>
+        <input type="reset" value="Wyczyść" style="padding:6px 14px; background:#2e2e5e; color:white; border:none; border-radius:4px; cursor:pointer;">
+    </div>
+</div>
+
+    <br>
+    <h2>Czym jest &lt;label&gt;?</h2>
+    <p>Znacznik służący do opisywania pól formularza. Po kliknięciu w label przeglądarka automatycznie aktywuje powiązane z nim pole input. Poprawia dostępność strony i ułatwia korzystanie z formularza.</p>
+
+    <h2>Łączenie label z input przez atrybut for i id</h2>
+    <p>Atrybut <code>for</code> w label musi mieć taką samą wartość jak atrybut <code>id</code> w input — dzięki temu są ze sobą połączone.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;label for="imie"&gt;Imię:&lt;/label&gt;
+&lt;input type="text" id="imie" name="imie" placeholder="Wpisz imię"&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <label for="imie" style="display:block; margin-bottom:4px;">Imię:</label>
+        <input type="text" id="imie" placeholder="Wpisz imię" style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+    </div>
+
+    <br>
+    <h2>Łączenie label przez umieszczenie w nim inputa</h2>
+    <p>Drugi sposób to umieszczenie inputa bezpośrednio wewnątrz label — wtedy nie potrzebujemy atrybutów for i id.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;label&gt;
+    Email:
+    &lt;input type="email" placeholder="Wpisz email"&gt;
+&lt;/label&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <label style="display:block;">
+            Email:
+            <input type="email" placeholder="Wpisz email" style="display:block; margin-top:4px; padding:8px; border:1px solid #ccc; border-radius:6px;">
+        </label>
+    </div>
+</main>
+        
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

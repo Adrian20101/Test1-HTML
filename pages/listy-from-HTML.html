@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Listy w formularzach</h1>
+    <h2>Czym jest &lt;select&gt;?</h2>
+    <p>Znacznik tworzący rozwijaną listę wyboru. Wewnątrz umieszczamy znaczniki &lt;option&gt; - każdy to jedna pozycja na liście. Użytkownik może wybrać jedną opcję (domyślnie) lub wiele naraz z atrybutem <code>multiple</code>.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;label for="miasto"&gt;Wybierz miasto:&lt;/label&gt;
+&lt;select id="miasto" name="miasto"&gt;
+    &lt;option value="krakow"&gt;Kraków&lt;/option&gt;
+    &lt;option value="warszawa"&gt;Warszawa&lt;/option&gt;
+    &lt;option value="gdansk"&gt;Gdańsk&lt;/option&gt;
+&lt;/select&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <label style="display:block; margin-bottom:4px;">Wybierz miasto:</label>
+        <select style="padding:8px; border:1px solid #ccc; border-radius:6px; width:200px;">
+            <option>Kraków</option>
+            <option>Warszawa</option>
+            <option>Gdańsk</option>
+        </select>
+    </div>
+
+    <br>
+    <h2>Czym jest &lt;optgroup&gt;?</h2>
+    <p>Znacznik służący do grupowania opcji wewnątrz &lt;select&gt; w kategorie. Atrybut <code>label</code> określa nazwę grupy - wyświetla się jako nieaktywny nagłówek na liście.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;select name="kraj"&gt;
+    &lt;optgroup label="Europa"&gt;
+        &lt;option value="pl"&gt;Polska&lt;/option&gt;
+        &lt;option value="de"&gt;Niemcy&lt;/option&gt;
+    &lt;/optgroup&gt;
+    &lt;optgroup label="Azja"&gt;
+        &lt;option value="jp"&gt;Japonia&lt;/option&gt;
+        &lt;option value="cn"&gt;Chiny&lt;/option&gt;
+    &lt;/optgroup&gt;
+&lt;/select&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <select style="padding:8px; border:1px solid #ccc; border-radius:6px; width:200px;">
+            <optgroup label="Europa">
+                <option>Polska</option>
+                <option>Niemcy</option>
+            </optgroup>
+            <optgroup label="Azja">
+                <option>Japonia</option>
+                <option>Chiny</option>
+            </optgroup>
+        </select>
+    </div>
+
+    <br>
+    <h2>Czym jest &lt;datalist&gt;?</h2>
+    <p>Znacznik tworzący listę podpowiedzi dla pola &lt;input&gt;. W przeciwieństwie do &lt;select&gt; użytkownik może również wpisać własną wartość — datalist tylko podpowiada. Łączymy go z inputem przez atrybut <code>list</code> i <code>id</code>.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;label for="jezyk"&gt;Język programowania:&lt;/label&gt;
+&lt;input type="text" id="jezyk" list="jezyki" placeholder="Wpisz lub wybierz"&gt;
+
+&lt;datalist id="jezyki"&gt;
+    &lt;option value="HTML"&gt;
+    &lt;option value="CSS"&gt;
+    &lt;option value="JavaScript"&gt;
+    &lt;option value="Python"&gt;
+    &lt;option value="C++"&gt;
+&lt;/datalist&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <label style="display:block; margin-bottom:4px;">Język programowania:</label>
+        <input type="text" list="jezyki" placeholder="Wpisz lub wybierz" style="padding:8px; border:1px solid #ccc; border-radius:6px; width:200px;">
+        <datalist id="jezyki">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="JavaScript">
+            <option value="Python">
+            <option value="C++">
+        </datalist>
+    </div>
+</main>
+
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

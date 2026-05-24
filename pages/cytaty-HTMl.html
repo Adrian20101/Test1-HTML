@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+            <h1>Cytaty</h1>
+            <h2>Za co odpowiada znacznik &lt;blockquote&gt;?</h2>
+            <p>Znacznik blokowy służący do oznaczania długich cytatów zaczerpniętych z zewnętrznego źródła. Przeglądarka domyślnie wcina jego zawartość z obu stron.</p>
+                <div class="kod">
+                    <pre><code>
+&lt;blockquote cite="https://pl.wikipedia.org/wiki/Albert_Einstein"&gt;
+    &lt;p&gt;Wyobraźnia jest ważniejsza niż wiedza.&lt;/p&gt;
+&lt;/blockquote&gt;
+                    </code></pre>
+                </div>
+                <br>
+                <div class="kod">
+                    <blockquote cite="https://pl.wikipedia.org/wiki/Albert_Einstein">
+                        <p>Wyobraźnia jest ważniejsza niż wiedza.</p>
+                    </blockquote>
+                    </div>
+                <h2>Za co odpowiada znacznik &lt;q&gt;?</h2>
+<p>Znacznik liniowy do krótkich cytatów wstawianych w środku zdania. Przeglądarka automatycznie dodaje cudzysłowy — nie trzeba ich wpisywać ręcznie.</p>
+
+                <div class="kod">
+<pre><code>
+&lt;p&gt;Einstein powiedział, że &lt;q&gt;wyobraźnia jest ważniejsza niż wiedza&lt;/q&gt;.&lt;/p&gt;
+</code></pre>
+                </div>
+                <br>
+                <div class="kod">
+                    <p>Einstein powiedział, że <q>wyobraźnia jest ważniejsza niż wiedza</q>.</p>
+                </div>
+
+                <!-- CITE -->
+                <h2>Za co odpowiada znacznik &lt;cite&gt;?</h2>
+                <p>Znacznik liniowy do oznaczania tytułu dzieła — książki, filmu, artykułu itp. Przeglądarka wyświetla go kursywą. Uwaga: oznacza tytuł dzieła, nie autora!</p>
+
+                <div class="kod">
+<pre><code>
+&lt;p&gt;Przeczytałem książkę &lt;cite&gt;Wiedźmin&lt;/cite&gt; Andrzeja Sapkowskiego.&lt;/p&gt;
+</code></pre>
+                </div>
+                <br>
+                <div class="kod">
+                    <p>Przeczytałem książkę <cite>Wiedźmin</cite> Andrzeja Sapkowskiego.</p>
+                </div>
+        </main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

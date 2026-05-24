@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+            <h1>Tabele</h1>
+            <h2>Za co odpowiadaja tabele?</h2>
+            <p>Jest to znacznik kontenerowy który pozwala nam na utowrzenie tabeli na stronie. Używamy w nim takich znaczników jak tr, th, td. &lt;tr&gt; odpowiada za wywołanie rzędu dla kolumny, &lt;th&gt; odpowiada za utworzenie komórki głównej, która jest wyróżniająca na tle innych, normalnych komórek które tworzy się za pomocą znacznika &lt;td&gt;. Do tworzenia tabel często używamy stylu który dodaja obramowanie dla tabeli.</p>
+                <div class="kod">
+                    <pre><code>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Nagłówek 1&lt;/th&gt;
+        &lt;th&gt;Nagłówek 2&lt;/th&gt;
+        &lt;th&gt;Nagłówek 3&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Komórka 1&lt;/td&gt;
+        &lt;td&gt;Komórka 2&lt;/td&gt;
+        &lt;td&gt;Komórka 3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Komórka 4&lt;/td&gt;
+        &lt;td&gt;Komórka 5&lt;/td&gt;
+        &lt;td&gt;Komórka 6&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+                    </code></pre>
+                </div>
+                <br>
+                <div class="kod">
+                    <table>
+                        <tr>
+                            <th>Nagłówek 1</th>
+                            <th>Nagłówek 2</th>
+                            <th>Nagłówek 3</th>
+                        </tr>
+                        <tr>
+                            <td>Komórka 1</td>
+                            <td>Komórka 2</td>
+                            <td>Komórka 3</td>
+                        </tr>
+                        <tr>
+                            <td>Komórka 4</td>
+                            <td>Komórka 5</td>
+                            <td>Komórka 6</td>
+                        </tr>
+                    </table>
+                    </div>
+                <br>
+                <div class="kod" >
+                    <table style="border:2px solid black">
+                        <tr style="border:2px solid black">
+                            <th style="border:2px solid black">Nagłówek 1</th>
+                            <th style="border:2px solid black">Nagłówek 2</th>
+                            <th style="border:2px solid black">Nagłówek 3</th>
+                        </tr>
+                        <tr style="border:2px solid black">
+                            <td style="border:2px solid black">Komórka 1</td>
+                            <td style="border:2px solid black">Komórka 2</td>
+                            <td style="border:2px solid black">Komórka 3</td>
+                        </tr>
+                        <tr style="border:2px solid black">
+                            <td style="border:2px solid black">Komórka 4</td>
+                            <td style="border:2px solid black">Komórka 5</td>
+                            <td style="border:2px solid black">Komórka 6</td>
+                        </tr>
+                    </table>
+                    </div>
+        </main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

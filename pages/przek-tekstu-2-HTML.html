@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Przekształcenia tekstu - część 2</h1>
+
+    <h2>&lt;mark&gt; i &lt;small&gt; — wyróżnienie i pomniejszenie</h2>
+    <p>To przeciwieństwa pod względem uwagi - &lt;mark&gt; przyciąga wzrok zaznaczając tekst kolorem, a &lt;small&gt; odciąga wzrok zmniejszając tekst do mniej ważnych informacji.</p>
+    <div class="kod">
+        <pre><code>
+&lt;p&gt;Szukana fraza to &lt;mark&gt;HTML&lt;/mark&gt; i CSS.&lt;/p&gt;
+&lt;p&gt;Cena 99 zł &lt;small&gt;(brutto, z VAT)&lt;/small&gt;&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p>Szukana fraza to <mark>HTML</mark> i CSS. - &lt;mark&gt;</p>
+        <p>Cena 99 zł <small>(brutto, z VAT)</small> - &lt;small&gt;</p>
+    </div>
+
+    <br>
+    <h2>&lt;sup&gt; i &lt;sub&gt; — indeks górny i dolny</h2>
+    <p>To przeciwieństwa - &lt;sup&gt; unosi tekst do góry jako indeks górny (potęgi, przypisy), a &lt;sub&gt; opuszcza tekst w dół jako indeks dolny (wzory chemiczne).</p>
+    <div class="kod">
+        <pre><code>
+&lt;p&gt;2&lt;sup&gt;10&lt;/sup&gt; = 1024&lt;/p&gt;
+&lt;p&gt;Wzór wody to H&lt;sub&gt;2&lt;/sub&gt;O.&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p>2<sup>10</sup> = 1024 - &lt;sup&gt;</p>
+        <p>Wzór wody to H<sub>2</sub>O. - &lt;sub&gt;</p>
+    </div>
+
+    <br>
+    <h2>&lt;pre&gt; — zachowanie formatowania</h2>
+    <p>Zachowuje oryginalne formatowanie tekstu - spacje, wcięcia i nowe linie są wyświetlane dokładnie tak jak zostały wpisane w kodzie. Używamy go do wyświetlania bloków kodu lub sformatowanego tekstu.</p>
+    <div class="kod">
+        <pre><code>
+&lt;pre&gt;
+    Imię:     Jan
+    Nazwisko: Kowalski
+    Wiek:     25
+&lt;/pre&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <pre>
+    Imię:     Jan
+    Nazwisko: Kowalski
+    Wiek:     25
+        </pre>
+    </div>
+
+    <br>
+    <h2>Porównanie</h2>
+    <div class="kod">
+        <table style="width:100%; border-collapse:collapse;">
+            <tr style="background:#1a1a2e; color:white;">
+                <th style="padding:10px; text-align:left;">Znacznik</th>
+                <th style="padding:10px; text-align:left;">Efekt</th>
+                <th style="padding:10px; text-align:left;">Zastosowanie</th>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;"><code>&lt;mark&gt;</code></td>
+                <td style="padding:10px;"><mark>zaznaczony</mark></td>
+                <td style="padding:10px;">Wyróżnienie wyników wyszukiwania</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                <td style="padding:10px;"><code>&lt;small&gt;</code></td>
+                <td style="padding:10px;"><small>mniejszy tekst</small></td>
+                <td style="padding:10px;">Przypisy, prawa autorskie</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;"><code>&lt;sup&gt;</code></td>
+                <td style="padding:10px;">x<sup>2</sup> indeks górny</td>
+                <td style="padding:10px;">Potęgi, przypisy</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                <td style="padding:10px;"><code>&lt;sub&gt;</code></td>
+                <td style="padding:10px;">H<sub>2</sub>O indeks dolny</td>
+                <td style="padding:10px;">Wzory chemiczne</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;"><code>&lt;pre&gt;</code></td>
+                <td style="padding:10px;">zachowuje&nbsp;formatowanie</td>
+                <td style="padding:10px;">Bloki kodu, sformatowany tekst</td>
+            </tr>
+        </table>
+    </div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

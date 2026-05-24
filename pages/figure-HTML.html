@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Figurecaption</h1>
+    <h2>Za co odpowiada znacznik &lt;figure&gt;?</h2>
+    <p>Znacznik &lt;figure&gt; to blokowy kontener służący do grupowania treści multimedialnych - najczęściej zdjęć, wykresów lub fragmentów kodu - razem z ich opisem. Sam w sobie nic nie wyświetla, ale semantycznie mówi przeglądarce że jego zawartość jest samodzielną, wyodrębnioną treścią.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;figure&gt;
+    &lt;img src="zdjecie.jpg" alt="opis zdjęcia"&gt;
+&lt;/figure&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <figure>
+            <div style="width:200px; height:120px; background:#2e2e5e; border-radius:6px;"></div>
+        </figure>
+    </div>
+
+    <br>
+    <h2>Za co odpowiada znacznik &lt;figcaption&gt;?</h2>
+    <p>Znacznik &lt;figcaption&gt; to podpis dla elementu &lt;figure&gt;. Umieszczamy go wewnątrz &lt;figure&gt; - na początku lub na końcu. Przeglądarka wyświetla go jako zwykły tekst, ale semantycznie jest powiązany ze swoim &lt;figure&gt;.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;figure&gt;
+    &lt;img src="zdjecie.jpg" alt="opis zdjęcia"&gt;
+    &lt;figcaption&gt;Opis zdjęcia&lt;/figcaption&gt;
+&lt;/figure&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <figure style="margin:0;">
+            <div style="width:200px; height:120px; background:#2e2e5e; border-radius:6px 6px 0 0;"></div>
+            <figcaption>Opis zdjęcia</figcaption>
+        </figure>
+    </div>
+
+    <br>
+    <h2>Figcaption na górze i na dole</h2>
+    <p>Podpis można umieścić zarówno przed jak i po zdjęciu - zależy od tego gdzie chcemy żeby się wyświetlał.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;!-- podpis na górze --&gt;
+&lt;figure&gt;
+    &lt;figcaption&gt;Podpis na górze&lt;/figcaption&gt;
+    &lt;img src="zdjecie.jpg" alt="opis"&gt;
+&lt;/figure&gt;
+
+&lt;!-- podpis na dole --&gt;
+&lt;figure&gt;
+    &lt;img src="zdjecie.jpg" alt="opis"&gt;
+    &lt;figcaption&gt;Podpis na dole&lt;/figcaption&gt;
+&lt;/figure&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod" style="display:flex; gap:20px;">
+        <figure style="margin:0;">
+            <figcaption>Podpis na górze</figcaption>
+            <div style="width:150px; height:90px; background:#2e2e5e; border-radius:6px;"></div>
+        </figure>
+        <figure style="margin:0;">
+            <div style="width:150px; height:90px; background:#1a1a2e; border-radius:6px;"></div>
+            <figcaption>Podpis na dole</figcaption>
+        </figure>
+    </div>
+
+    <br>
+    <h2>Figure z kodem zamiast zdjęcia</h2>
+    <p>&lt;figure&gt; nie musi zawierać tylko zdjęć - można w nim umieścić również fragment kodu, cytat lub tabelę wraz z podpisem.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;figure&gt;
+    &lt;pre&gt;&lt;code&gt;
+        p { color: red; }
+    &lt;/code&gt;&lt;/pre&gt;
+    &lt;figcaption&gt;Przykład stylowania paragrafu w CSS&lt;/figcaption&gt;
+&lt;/figure&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <figure style="margin:0;">
+            <pre style="background:#1a1a2e; color:white; padding:10px; border-radius:6px; margin:0;"><code>p { color: red; }</code></pre>
+            <figcaption>Przykład stylowania paragrafu w CSS</figcaption>
+        </figure>
+    </div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

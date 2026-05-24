@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+            <h1>Zdjęcia</h1>
+            <h2>Czym jest znacznik &lt;img&gt;</h2>
+            <p>Jest to znacznik pojedyńczy który tak naprawde jest pusty w srodku a za wszystko odpowiadają jego atrybuty.<br>Jeśli chcielibyśmi dostać się do zdjęcia z innego foldera to musimy użyć specjalnego polecenia w kodzie np. src="zdjęcia/pies.jpg". Natomiast jeśli zdjęcie znajduje się w zewnętrzym folderze to aby się dostać należy użyć polecenia np. src="../pies.jpg". Jest to bardzo ważne, ponieważ w innnym wypadku prgram będzie szukał zdjęcia w miejscu w którym go nie ma.</p>
+            <h2>Co robią jego atrybuty?</h2>
+                <ul style="padding:  0 0 30px 30px ;">
+                    <li>src(obowiązkowy) — ścieżka do pliku obrazu, bez tego atrybut obraz się nie wyświetli.</li>
+                    <li>alt(obowiązkowy) — tekst alternatywny wyświetlany gdy obraz się nie załaduje lub program go nie znajdzie.</li>
+                    <li>width - dzięki niej możemy ustawić szerokość obrazu.</li>
+                    <li>height - dzięki niej możemy ustawić wysokość obrazu.</li>
+                    <li>title — tekst który pojawi się po najechaniu myszką na obraz.</li>
+                </ul>
+                <div class="kod">
+                    <pre><code>                        
+&lt;img src="polana.jpg" alt="brak zdjęcia"&gt;
+&lt;img src="modern.jpg" alt="brak zdjęcia"&gt;
+                         </code></pre>
+                </div>
+                <br>
+                        <div class="kod">
+<img src="../src/polana.jpg" alt="brak zdjęcia">
+<img src="../src/modern.jpg" alt="brak zdjęcia" width="660px" height="255px">
+                </div>
+                <p style="margin-top: 40px;">Należy pamiętać, że przy zminie rozmiarów z mniejszych na większe obrarz będzie się rozmazywał, dlatego powinno się zmniejszać rozmiary  </p>
+                <div class="kod">
+                    <pre><code>                        
+&lt;img src="polana.jpg" alt="brak zdjęcia" width="560px" height="200px"&gt;
+&lt;img src="polana.jpg" alt="brak zdjęcia" width="560px" height="200px"&gt;
+                         </code></pre>
+                </div>
+                <br>
+                        <div class="kod">
+<img src="../src/polana.jpg" alt="brak zdjęcia" width="560px" height="200px">
+<img src="../src/modern.jpg" alt="brak zdjęcia" width="560px" height="200px">
+                </div>
+                <p style="margin-top: 40px;">Aby po najechaniu na obraz wyświetlił nam się napis używamy atrbutu "title"</p>
+                <div class="kod">
+                    <pre><code>                        
+&lt;img src="polana.jpg" alt="brak zdjęcia" width="560px" height="200px" title="polana"&gt;
+&lt;img src="modern.jpg" alt="brak zdjęcia" width="560px" height="200px" title="modern"&gt;
+                         </code></pre>
+                </div>
+                <br>
+                        <div class="kod">
+<img src="../src/polana.jpg" alt="brak zdjęcia" width="560px" height="200px" title="polana">
+<img src="../src/modern.jpg" alt="brak zdjęcia" width="560px" height="200px" title="modern">
+                </div>
+        </main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

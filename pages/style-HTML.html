@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Style w HTML</h1>
+    <h2>Czym są style?</h2>
+    <p>Style to sposób na nadanie wyglądu elementom HTML — zmieniamy nimi kolory, czcionki, rozmiary, odstępy i wiele więcej. W HTML mamy trzy sposoby na dodanie stylów do strony.</p>
+
+    <br>
+    <h2>1. Styl lokalny — bezpośrednio w znaczniku</h2>
+    <p>Styl dodany bezpośrednio do elementu za pomocą atrybutu <code>style=""</code>. Działa tylko na ten jeden element. Nie zalecany do dużych projektów — trudny w utrzymaniu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;p style="color: red; font-size: 24px;"&gt;Czerwony tekst&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p style="color: red; font-size: 24px;">Czerwony tekst</p>
+    </div>
+
+    <br>
+    <h2>2. Styl wewnętrzny — w znaczniku &lt;style&gt; w &lt;head&gt;</h2>
+    <p>Style zapisane w znaczniku &lt;style&gt; wewnątrz &lt;head&gt;. Działają na całą stronę. Dobre dla małych projektów jednoplikowych.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;style&gt;
+    p {
+        color: blue;
+        font-size: 20px;
+    }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;p&gt;Niebieski tekst&lt;/p&gt;
+&lt;p&gt;Ten też będzie niebieski&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p style="color: blue; font-size: 20px;">Niebieski tekst</p>
+        <p style="color: blue; font-size: 20px;">Ten też będzie niebieski</p>
+    </div>
+
+    <br>
+    <h2>3. Styl zewnętrzny — osobny plik CSS</h2>
+    <p>Style zapisane w osobnym pliku z rozszerzeniem <code>.css</code>, podłączonym do strony przez znacznik &lt;link&gt; w &lt;head&gt;. Najlepsza metoda — jeden plik CSS może obsługiwać wiele stron naraz.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;!-- w pliku HTML --&gt;
+&lt;link rel="stylesheet" href="styl.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;p&gt;Ten paragraf jest stylowany z pliku styl.css&lt;/p&gt;
+
+
+&lt;!-- w pliku styl.css --&gt;
+p {
+    color: green;
+    font-size: 18px;
+}
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p style="color: green; font-size: 18px;">Ten paragraf jest stylowany z pliku styl.css</p>
+    </div>
+
+    <br>
+    <h2>Porównanie metod</h2>
+
+    <div class="kod">
+        <table style="width:100%; border-collapse:collapse;">
+            <tr style="background:#1a1a2e; color:white;">
+                <th style="padding:10px; text-align:left;">Metoda</th>
+                <th style="padding:10px; text-align:left;">Gdzie</th>
+                <th style="padding:10px; text-align:left;">Zasięg</th>
+                <th style="padding:10px; text-align:left;">Zalecana</th>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;">Lokalny</td>
+                <td style="padding:10px;"><code>style=""</code> w znaczniku</td>
+                <td style="padding:10px;">Jeden element</td>
+                <td style="padding:10px;">Rzadko</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                <td style="padding:10px;">Wewnętrzny</td>
+                <td style="padding:10px;"><code>&lt;style&gt;</code> w &lt;head&gt;</td>
+                <td style="padding:10px;">Jedna strona</td>
+                <td style="padding:10px;">W małych projektach</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;">Zewnętrzny</td>
+                <td style="padding:10px;">Plik <code>.css</code></td>
+                <td style="padding:10px;">Cały projekt</td>
+                <td style="padding:10px;">Tak</td>
+            </tr>
+        </table>
+    </div>
+
+    <br>
+    <h2>Pierwszeństwo stylów</h2>
+    <p>Gdy kilka metod stylowania dotyczy tego samego elementu — wygrywa ta która jest bliżej elementu. Czyli wewnętrzny bije styl zewnętrzny, a styl lokalny bije wewnętrzny.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;!-- styl zewnętrzny mówi: color: green --&gt;
+&lt;!-- styl wewnętrzny mówi: color: blue  --&gt;
+&lt;!-- styl lokalny mówi:     color: red   --&gt;
+
+&lt;p style="color: red;"&gt;Jaki kolor wygra?&lt;/p&gt;
+
+&lt;!-- Odpowiedź: czerwony — lokalny wygrywa --&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p><strong>Lokalny</strong> &gt; <strong>Wewnętrzny</strong> &gt; <strong>Zewnętrzny</strong></p>
+        <p style="color:red; margin-top:10px;">Ten tekst jest czerwony bo ma styl lokalny — wygrywa nad resztą.</p>
+    </div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjęcia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="Przeksztalcenia1-HTML.html">b, strong, i, em, ins, del</a>
+                <a href="Przeksztalcenia2-HTML.html">mark, small, sup, sub, pre</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="Cytaty-HTML.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">Tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="Listy-HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="Definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="Div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="Span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="ClassyId-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="Uklad-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="Figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="Znaki-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="Style-HTML.html">Style</a>
+            </details>
+            <details open>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="Mapy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="Formularze-HTML.html">Formularze</a>
+                <a href="Input-HTML.html">Input i Label</a>
+                <a href="Fieldset-HTML.html">Fieldset i Textarea</a>
+                <a href="Listy-input-HTML.html">Listy</a>
+                <a href="Button-HTML.html">Button</a>
+            </details>
+        </nav>
+
+        <main>
+            <h1>Mapy odsyłaczy</h1>
+            <h2>Czym jest mapa odsyłaczy?</h2>
+            <p>Mapa odsyłaczy to technika pozwalająca podzielić jeden obrazek na kilka klikalnych obszarów - każdy z nich może prowadzić do innego miejsca. Tworzymy ją za pomocą znaczników &lt;map&gt; i &lt;area&gt;.</p>
+
+            <br>
+            <h2>Potrzebne znaczniki</h2>
+            <div class="kod">
+                <pre><code>
+&lt;img src="obrazek.jpg" usemap="#nazwamapy" alt="opis"&gt;
+
+&lt;map name="nazwamapy"&gt;
+    &lt;area shape="rect" coords="x1,y1,x2,y2" href="strona.html" alt="opis"&gt;
+&lt;/map&gt;
+                </code></pre>
+            </div>
+            <br>
+            <div class="kod">
+                <ul style="padding-left:20px;">
+                    <li style="list-style-type:inherit;"><code>usemap="#nazwa"</code> - łączy obrazek z mapą, nazwa musi być taka sama jak w map</li>
+                    <li style="list-style-type:inherit;"><code>&lt;map name=""&gt;</code> - definiuje mapę odsyłaczy</li>
+                    <li style="list-style-type:inherit;"><code>&lt;area&gt;</code> - pojedynczy klikalny obszar na obrazku</li>
+                    <li style="list-style-type:inherit;"><code>shape=""</code> - kształt obszaru: rect, circle lub poly</li>
+                    <li style="list-style-type:inherit;"><code>coords=""</code> - współrzędne obszaru w pikselach</li>
+                    <li style="list-style-type:inherit;"><code>href=""</code> - adres do którego prowadzi kliknięcie</li>
+                    <li style="list-style-type:inherit;"><code>alt=""</code> - tekst alternatywny obszaru</li>
+                </ul>
+            </div>
+
+            <br>
+            <h2>Kształty obszarów</h2>
+            <div class="kod">
+                <table style="width:100%; border-collapse:collapse;">
+                    <tr style="background:#1a1a2e; color:white;">
+                        <th style="padding:10px; text-align:left;">Shape</th>
+                        <th style="padding:10px; text-align:left;">Coords</th>
+                        <th style="padding:10px; text-align:left;">Opis współrzędnych</th>
+                    </tr>
+                    <tr style="border-bottom:1px solid #ccc;">
+                        <td style="padding:10px;"><code>rect</code></td>
+                        <td style="padding:10px;"><code>x1,y1,x2,y2</code></td>
+                        <td style="padding:10px;">lewy górny róg i prawy dolny róg</td>
+                    </tr>
+                    <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                        <td style="padding:10px;"><code>circle</code></td>
+                        <td style="padding:10px;"><code>cx,cy,r</code></td>
+                        <td style="padding:10px;">środek koła i jego promień</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:10px;"><code>poly</code></td>
+                        <td style="padding:10px;"><code>x1,y1,x2,y2,x3,y3...</code></td>
+                        <td style="padding:10px;">dowolna liczba wierzchołków wielokąta</td>
+                    </tr>
+                </table>
+            </div>
+
+            <br>
+            <h2>Prostokąt — shape="rect"</h2>
+            <p>Coords przyjmuje 4 wartości: x1,y1 to lewy górny róg, x2,y2 to prawy dolny róg prostokąta.</p>
+            <div class="kod">
+                <pre><code>
+&lt;src="../src/mapa.jpg" usemap="#mapa1" alt="mapa" width="400" height="150"&gt;
+
+&lt;map name="mapa1"&gt;
+    &lt;area shape="rect"
+          coords="0,0,200,150"
+          href="lewa.html"
+          alt="lewa strona"&gt;
+
+    &lt;area shape="rect"
+          coords="200,0,400,150"
+          href="prawa.html"
+          alt="prawa strona"&gt;
+&lt;/map&gt;
+                </code></pre>
+            </div>
+            <br>
+            <div class="kod">
+                <img src="../src/mapa.jpg" usemap="#mapa1" alt="mapa" width="400" height="150">
+                <map name="mapa1">
+                    <area shape="rect" coords="0,0,200,150" href="lewa.html" alt="lewa strona">
+                    <area shape="rect" coords="200,0,400,150" href="prawa.html" alt="prawa strona">
+                </map>
+            </div>
+
+            <br>
+            <h2>Koło — shape="circle"</h2>
+            <p>Coords przyjmuje 3 wartości: cx,cy to środek koła, r to promień w pikselach.</p>
+            <div class="kod">
+                <pre><code>
+&lt;img v usemap="#mapa2" alt="mapa" width="400" height="150"&gt;
+
+&lt;map name="mapa2"&gt;
+    &lt;area shape="circle"
+          coords="200,75,60"
+          href="srodek.html"
+          alt="środek obrazka"&gt;
+&lt;/map&gt;
+                </code></pre>
+            </div>
+            <br>
+            <div class="kod">
+                <img src="../src/mapa.jpg" src="../src/mapa.jpg" usemap="#mapa2" alt="mapa" width="400" height="150">
+                <map name="mapa2">
+                    <area shape="circle" coords="200,75,60" href="srodek.html" alt="środek obrazka">
+                </map>
+            </div>
+
+            <br>
+            <h2>Kompletny przykład z trzema obszarami</h2>
+            <div class="kod">
+                <pre><code>
+&lt;img src="../src/mapa.jpg" usemap="#mojamapa" alt="mapa" width="400" height="100"&gt;
+
+&lt;map name="mojamapa"&gt;
+    &lt;area shape="rect"
+          coords="0,0,133,100"
+          href="https://www.google.pl"
+          alt="Google"
+          target="_blank"&gt;
+
+    &lt;area shape="rect"
+          coords="133,0,266,100"
+          href="https://www.wikipedia.org"
+          alt="Wikipedia"
+          target="_blank"&gt;
+
+    &lt;area shape="rect"
+          coords="266,0,400,100"
+          href="https://www.onet.pl"
+          alt="Onet"
+          target="_blank"&gt;
+&lt;/map&gt;
+                </code></pre>
+            </div>
+            <br>
+            <div class="kod">
+                <img src="../src/mapa.jpg" usemap="#mojamapa" alt="mapa" width="400" height="100">
+                <map name="mojamapa">
+                    <area shape="rect" coords="0,0,133,100" href="https://www.google.pl" alt="Google" target="_blank">
+                    <area shape="rect" coords="133,0,266,100" href="https://www.wikipedia.org" alt="Wikipedia" target="_blank">
+                    <area shape="rect" coords="266,0,400,100" href="https://www.onet.pl" alt="Onet" target="_blank">
+                </map>
+            </div>
+
+            <br>
+            <h2>Jak znaleźć współrzędne?</h2>
+            <p>Otwórz obrazek w programie Paint — w lewym dolnym rogu widać współrzędne kursora w pikselach. Najedź na interesujący cię punkt i odczytaj wartości X i Y. Użyj tych wartości w atrybucie coords.</p>
+            <div class="kod">
+                <pre><code>
+&lt;!-- obrazek ma rozmiar 400x200px --&gt;
+&lt;!-- chcemy obszar na lewą połowę --&gt;
+&lt;!-- lewy górny róg: 0,0 --&gt;
+&lt;!-- prawy dolny róg: 200,200 --&gt;
+
+&lt;area shape="rect" coords="0,0,200,200" href="lewa.html" alt="lewa połowa"&gt;
+                </code></pre>
+            </div>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Znaki i Znaczniki specjalne</h1>
+    <h2>Za co odpowiada znacznik &lt;code&gt;?</h2>
+    <p>Znacznik liniowy służący do oznaczania fragmentu kodu wewnątrz tekstu. Przeglądarka wyświetla go czcionką o stałej szerokości (monospace) co wizualnie odróżnia kod od reszty tekstu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;p&gt;Właściwość &lt;code&gt;color: red;&lt;/code&gt; zmienia kolor tekstu.&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p>Właściwość <code>color: red;</code> zmienia kolor tekstu.</p>
+    </div>
+
+    <br>
+    <h2>Za co odpowiada znacznik &lt;kbd&gt;?</h2>
+    <p>Znacznik liniowy służący do oznaczania klawiszy klawiatury lub skrótów klawiszowych. Przeglądarka wyświetla go czcionką monospace - często styluje się go dodatkowo w CSS żeby wyglądał jak fizyczny klawisz.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;p&gt;Aby skopiować naciśnij &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;C&lt;/kbd&gt;.&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p>Aby skopiować naciśnij <kbd style="border:1px solid #aaa; border-radius:4px; padding:2px 6px; background:#f0f0f0;">Ctrl</kbd> + <kbd style="border:1px solid #aaa; border-radius:4px; padding:2px 6px; background:#f0f0f0;">C</kbd>.</p>
+    </div>
+
+    <br>
+    <h2>Za co odpowiada znacznik &lt;pre&gt;?</h2>
+    <p>Znacznik blokowy który zachowuje formatowanie tekstu - spacje, wcięcia i nowe linie są wyświetlane dokładnie tak jak zostały wpisane w kodzie. Używamy go razem z &lt;code&gt; do wyświetlania bloków kodu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;pre&gt;&lt;code&gt;
+    .klasa {
+        color: red;
+        font-size: 20px;
+    }
+&lt;/code&gt;&lt;/pre&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <pre><code>
+    .klasa {
+        color: red;
+        font-size: 20px;
+    }
+        </code></pre>
+    </div>
+
+    <br>
+    <h2>Znaki specjalne — encje HTML</h2>
+    <p>Niektóre znaki mają specjalne znaczenie w HTML i nie można ich wpisać bezpośrednio w kodzie. Zamiast nich używamy encji - specjalnych ciągów znaków zaczynających się od & i kończących średnikiem.</p>
+
+    <div class="kod">
+        <table style="width:100%; border-collapse:collapse;">
+            <tr style="background:#1a1a2e; color:white;">
+                <th style="padding:10px; text-align:left;">Encja</th>
+                <th style="padding:10px; text-align:left;">Wynik</th>
+                <th style="padding:10px; text-align:left;">Opis</th>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;"><code>&amp;lt;</code></td>
+                <td style="padding:10px;">&lt;</td>
+                <td style="padding:10px;">Otwierający nawias znacznika</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                <td style="padding:10px;"><code>&amp;gt;</code></td>
+                <td style="padding:10px;">&gt;</td>
+                <td style="padding:10px;">Zamykający nawias znacznika</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;"><code>&amp;amp;</code></td>
+                <td style="padding:10px;">&amp;</td>
+                <td style="padding:10px;">Znak ampersand</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc; background:#f5f5f5;">
+                <td style="padding:10px;"><code>&amp;nbsp;</code></td>
+                <td style="padding:10px;">&nbsp;</td>
+                <td style="padding:10px;">Twarda spacja</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:10px;"><code>&amp;copy;</code></td>
+                <td style="padding:10px;">&copy;</td>
+                <td style="padding:10px;">Znak copyright</td>
+            </tr>
+            <tr style="background:#f5f5f5;">
+                <td style="padding:10px;"><code>&amp;quot;</code></td>
+                <td style="padding:10px;">&quot;</td>
+                <td style="padding:10px;">Cudzysłów</td>
+            </tr>
+        </table>
+    </div>
+
+    <br>
+    <h2>Przykład użycia encji w tekście</h2>
+    <p>Encji używamy gdy chcemy wyświetlić znaki specjalne jako zwykły tekst, np. pokazując kod HTML na stronie.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;p&gt;Znacznik &amp;lt;p&amp;gt; to paragraf.&lt;/p&gt;
+&lt;p&gt;Firma &amp;amp; Spółka &amp;copy; 2024&lt;/p&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <p>Znacznik &lt;p&gt; to paragraf.</p>
+        <p>Firma &amp; Spółka &copy; 2024</p>
+    </div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

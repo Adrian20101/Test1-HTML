@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Button</h1>
+    <h2>Czym jest &lt;button&gt;?</h2>
+    <p>Znacznik tworzący klikalny przycisk. W przeciwieństwie do &lt;input type="submit"&gt; wewnątrz buttona możemy umieścić dowolną treść - tekst, obrazek lub ikonę. Atrybut <code>type</code> określa jego zachowanie.</p>
+
+    <h2>Typy buttonów</h2>
+    <div class="kod">
+        <pre><code>
+&lt;button type="submit"&gt;Wyślij&lt;/button&gt;
+&lt;!-- wysyła formularz — domyślny typ --&gt;
+
+&lt;button type="reset"&gt;Wyczyść&lt;/button&gt;
+&lt;!-- czyści wszystkie pola formularza --&gt;
+
+&lt;button type="button"&gt;Kliknij&lt;/button&gt;
+&lt;!-- zwykły przycisk bez domyślnego działania --&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod" style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="submit" style="padding:8px 16px; background:#1a1a2e; color:white; border:none; border-radius:6px; cursor:pointer;">Wyślij</button>
+        <button type="reset" style="padding:8px 16px; background:#2e2e5e; color:white; border:none; border-radius:6px; cursor:pointer;">Wyczyść</button>
+        <button type="button" style="padding:8px 16px; background:#d0d0e8; color:#1a1a2e; border:none; border-radius:6px; cursor:pointer;">Kliknij</button>
+    </div>
+
+    <br>
+    <h2>Button w formularzu</h2>
+    <p>Najczęstsze zastosowanie to wysyłanie i czyszczenie formularza. Button typu submit wysyła dane, a reset przywraca wszystkie pola do wartości domyślnych.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;form action="wyslij.php" method="POST"&gt;
+    &lt;input type="text" name="imie" placeholder="Imię"&gt;
+    &lt;input type="email" name="email" placeholder="Email"&gt;
+    &lt;button type="submit"&gt;Wyślij formularz&lt;/button&gt;
+    &lt;button type="reset"&gt;Wyczyść pola&lt;/button&gt;
+&lt;/form&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <form style="display:flex; flex-direction:column; gap:8px; max-width:300px;">
+            <input type="text" placeholder="Imię" style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+            <input type="email" placeholder="Email" style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+            <div style="display:flex; gap:8px;">
+                <button type="submit" style="flex:1; padding:8px; background:#1a1a2e; color:white; border:none; border-radius:6px; cursor:pointer;">Wyślij formularz</button>
+                <button type="reset" style="flex:1; padding:8px; background:#d0d0e8; color:#1a1a2e; border:none; border-radius:6px; cursor:pointer;">Wyczyść pola</button>
+            </div>
+        </form>
+    </div>
+
+    <br>
+    <h2>Button jako link</h2>
+    <p>Możemy owinąć button znacznikiem &lt;a&gt; aby działał jak link - po kliknięciu przenosi użytkownika na inną stronę. Nie wymaga JavaScriptu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;a href="https://www.google.pl"&gt;
+    &lt;button type="button"&gt;Przejdź do Google&lt;/button&gt;
+&lt;/a&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <a href="https://www.google.pl">
+            <button type="button" style="padding:8px 16px; background:#1a1a2e; color:white; border:none; border-radius:6px; cursor:pointer;">Przejdź do Google</button>
+        </a>
+    </div>
+
+    <br>
+    <h2>Stylowanie buttonów przez CSS</h2>
+    <p>Button można dowolnie ostylować - zmienić kolor, zaokrąglenie, rozmiar czy dodać efekt najechania myszką przez pseudoklasę <code>:hover</code>.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;style&gt;
+    .btn {
+        padding: 10px 24px;
+        background: #1a1a2e;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    .btn:hover {
+        background: #2e2e5e;
+    }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;button class="btn"&gt;Najedź na mnie&lt;/button&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <button style="padding:10px 24px; background:#1a1a2e; color:white; border:none; border-radius:8px; cursor:pointer;" onmouseover="this.style.background='#2e2e5e'" onmouseout="this.style.background='#1a1a2e'">Najedź na mnie</button>
+    </div>
+</main>
+
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

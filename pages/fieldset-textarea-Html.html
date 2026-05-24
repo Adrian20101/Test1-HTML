@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Fieldset, Legend i Textarea</h1>
+    <h2>Czym jest &lt;fieldset&gt;?</h2>
+    <p>Znacznik blokowy służący do grupowania powiązanych ze sobą pól formularza. Przeglądarka domyślnie otacza go ramką, wizualnie oddzielając grupę od reszty formularza. Używamy go gdy formularz ma kilka sekcji tematycznych.</p>
+
+    <h2>Czym jest &lt;legend&gt;?</h2>
+    <p>Znacznik umieszczany jako pierwszy element wewnątrz &lt;fieldset&gt;. Wyświetla tytuł grupy pól - pojawia się na górnej ramce fieldset. Bez legend fieldset jest anonimową grupą bez opisu.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;form&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Dane osobowe&lt;/legend&gt;
+        &lt;label for="imie"&gt;Imię:&lt;/label&gt;
+        &lt;input type="text" id="imie" placeholder="Wpisz imię"&gt;
+        &lt;label for="nazwisko"&gt;Nazwisko:&lt;/label&gt;
+        &lt;input type="text" id="nazwisko" placeholder="Wpisz nazwisko"&gt;
+    &lt;/fieldset&gt;
+
+    &lt;fieldset&gt;
+        &lt;legend&gt;Dane kontaktowe&lt;/legend&gt;
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" placeholder="Wpisz email"&gt;
+        &lt;label for="tel"&gt;Telefon:&lt;/label&gt;
+        &lt;input type="tel" id="tel" placeholder="Wpisz telefon"&gt;
+    &lt;/fieldset&gt;
+&lt;/form&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <form style="display:flex; flex-direction:column; gap:15px;">
+            <fieldset style="border:2px solid #1a1a2e; border-radius:6px; padding:15px;">
+                <legend style="padding:0 8px; font-weight:bold;">Dane osobowe</legend>
+                <label style="display:block; margin-bottom:4px;">Imię:</label>
+                <input type="text" placeholder="Wpisz imię" style="display:block; margin-bottom:10px; padding:6px; border:1px solid #ccc; border-radius:4px;">
+                <label style="display:block; margin-bottom:4px;">Nazwisko:</label>
+                <input type="text" placeholder="Wpisz nazwisko" style="display:block; padding:6px; border:1px solid #ccc; border-radius:4px;">
+            </fieldset>
+            <fieldset style="border:2px solid #1a1a2e; border-radius:6px; padding:15px;">
+                <legend style="padding:0 8px; font-weight:bold;">Dane kontaktowe</legend>
+                <label style="display:block; margin-bottom:4px;">Email:</label>
+                <input type="email" placeholder="Wpisz email" style="display:block; margin-bottom:10px; padding:6px; border:1px solid #ccc; border-radius:4px;">
+                <label style="display:block; margin-bottom:4px;">Telefon:</label>
+                <input type="tel" placeholder="Wpisz telefon" style="display:block; padding:6px; border:1px solid #ccc; border-radius:4px;">
+            </fieldset>
+        </form>
+    </div>
+
+    <br>
+    <h2>Czym jest &lt;textarea&gt;?</h2>
+    <p>Znacznik służący do tworzenia wieloliniowego pola tekstowego. W przeciwieństwie do &lt;input type="text"&gt; pozwala użytkownikowi wpisać dłuższy tekst np. wiadomość, komentarz lub opis. Rozmiar można ustawić atrybutami <code>rows</code> i <code>cols</code> lub przez CSS.</p>
+
+    <div class="kod">
+        <pre><code>
+&lt;label for="wiadomosc"&gt;Wiadomość:&lt;/label&gt;
+&lt;textarea
+    id="wiadomosc"
+    name="wiadomosc"
+    rows="5"
+    cols="40"
+    placeholder="Wpisz wiadomość..."&gt;
+&lt;/textarea&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <label style="display:block; margin-bottom:4px;">Wiadomość:</label>
+        <textarea rows="5" placeholder="Wpisz wiadomość..." style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; box-sizing:border-box; resize:vertical;"></textarea>
+    </div>
+
+    <br>
+    <h2>Fieldset z textarea — przykład formularza kontaktowego</h2>
+    <div class="kod">
+        <pre><code>
+&lt;form&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Formularz kontaktowy&lt;/legend&gt;
+        &lt;label for="imie"&gt;Imię:&lt;/label&gt;
+        &lt;input type="text" id="imie" placeholder="Wpisz imię"&gt;
+        &lt;label for="msg"&gt;Wiadomość:&lt;/label&gt;
+        &lt;textarea id="msg" rows="4" placeholder="Wpisz wiadomość"&gt;&lt;/textarea&gt;
+        &lt;input type="submit" value="Wyślij"&gt;
+    &lt;/fieldset&gt;
+&lt;/form&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <form style="display:flex; flex-direction:column; gap:8px;">
+            <fieldset style="border:2px solid #1a1a2e; border-radius:6px; padding:15px;">
+                <legend style="padding:0 8px; font-weight:bold;">Formularz kontaktowy</legend>
+                <label style="display:block; margin-bottom:4px;">Imię:</label>
+                <input type="text" placeholder="Wpisz imię" style="display:block; margin-bottom:10px; padding:6px; border:1px solid #ccc; border-radius:4px; width:100%; box-sizing:border-box;">
+                <label style="display:block; margin-bottom:4px;">Wiadomość:</label>
+                <textarea rows="4" placeholder="Wpisz wiadomość" style="display:block; margin-bottom:10px; padding:6px; border:1px solid #ccc; border-radius:4px; width:100%; box-sizing:border-box; resize:vertical;"></textarea>
+                <input type="submit" value="Wyślij" style="padding:8px 20px; background:#1a1a2e; color:white; border:none; border-radius:6px; cursor:pointer;">
+            </fieldset>
+        </form>
+    </div>
+</main>
+        
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

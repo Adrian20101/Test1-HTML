@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Div</h1>
+    <h2>Za co odpowiada znacznik &lt;div&gt;?</h2>
+    <p>Znacznik &lt;div&gt; to blokowy kontener który sam w sobie nic nie robi i nic nie wyświetla. Służy do grupowania innych elementów. Dzięki niemu możemy nadać wspólny styl lub klasę całej grupie elementów naraz.</p>
+    <div class="kod">
+        <pre><code>
+&lt;div&gt;
+    &lt;p&gt;Paragraf 1&lt;/p&gt;
+    &lt;p&gt;Paragraf 2&lt;/p&gt;
+    &lt;p&gt;Paragraf 3&lt;/p&gt;
+&lt;/div&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <div style="padding-left:20px;">
+            <p>Paragraf 1</p>
+            <p>Paragraf 2</p>
+            <p>Paragraf 3</p>
+        </div>
+    </div>
+
+    <br>
+    <h2>Div z klasą i stylem</h2>
+    <p>Najczęstsze użycie &lt;div&gt; to nadanie mu klasy lub id, a następnie ostylowanie go przez CSS. Dzięki temu możemy np. pokolorować tło całej sekcji lub ustawić jej szerokość.</p>
+    <div class="kod">
+        <pre><code>
+&lt;div class="sekcja"&gt;
+    &lt;h2&gt;Tytuł sekcji&lt;/h2&gt;
+    &lt;p&gt;Treść sekcji.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="sekcja"&gt;
+    &lt;h2&gt;Tytuł sekcji 2&lt;/h2&gt;
+    &lt;p&gt;Treść sekcji 2.&lt;/p&gt;
+&lt;/div&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <div style="border: 2px solid #1a1a2e; border-radius:8px; padding:10px; margin-bottom:10px;">
+            <h2 style="margin:0 0 5px; color:#1a1a2e;">Tytuł sekcji</h2>
+            <p style="margin:0;">Treść sekcji.</p>
+        </div>
+        <div style="border: 2px solid #1a1a2e; border-radius:8px; padding:10px;">
+            <h2 style="margin:0 0 5px; color:#1a1a2e;">Tytuł sekcji 2</h2>
+            <p style="margin:0;">Treść sekcji 2.</p>
+        </div>
+    </div>
+
+    <br>
+    <h2>Div zagnieżdżony</h2>
+    <p>Divy można zagnieżdżać w sobie — jeden div może zawierać kolejne divy. Dzięki temu budujemy bardziej złożone układy strony, np. kolumny wewnątrz wiersza.</p>
+    <div class="kod">
+        <pre><code>
+&lt;div class="rzad"&gt;
+    &lt;div class="kolumna"&gt;
+        &lt;p&gt;Kolumna 1&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="kolumna"&gt;
+        &lt;p&gt;Kolumna 2&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="kolumna"&gt;
+        &lt;p&gt;Kolumna 3&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <div style="display:flex; gap:10px;">
+            <div style="flex:1; border: 2px solid #1a1a2e; border-radius:8px; padding:10px; text-align:center;">
+                <p style="margin:0;">Kolumna 1</p>
+            </div>
+            <div style="flex:1; border: 2px solid #1a1a2e; border-radius:8px; padding:10px; text-align:center;">
+                <p style="margin:0;">Kolumna 2</p>
+            </div>
+            <div style="flex:1; border: 2px solid #1a1a2e; border-radius:8px; padding:10px; text-align:center;">
+                <p style="margin:0;">Kolumna 3</p>
+            </div>
+        </div>
+    </div>
+</main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

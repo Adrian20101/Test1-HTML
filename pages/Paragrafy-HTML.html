@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+            <h1>Paragrafy i Nagłówki</h1>
+            <h2>Jak używać nagłówków w HTML?</h2>
+            <p>Nagłówki są posegregowane od 1 do 6 oraz używane zgodnie z hierarchią. H1 da nam największą czciąke, a H6 da najmniejszą. Im tekst jest większy tym bardziej jest on ważny na stronie, dlatego H1 używamy dla ważnych i treśliwych tekstów natomist np. H3 do wyróżnienia pewnego słowa.</p>
+            
+                <div class="kod">
+                    <pre><code>                        
+&lt;h1&gt;NAGŁÓWEK 1&lt;/h1&gt;
+&lt;h2&gt;NAGŁÓWEK 2&lt;/h2&gt;
+&lt;h3&gt;NAGŁÓWEK 3&lt;/h3&gt;
+&lt;h4&gt;NAGŁÓWEK 4&lt;/h4&gt;
+&lt;h5&gt;NAGŁÓWEK 5&lt;/h5&gt;
+&lt;h6&gt;NAGŁÓWEK 6&lt;/h6&gt;                            
+                        </code></pre>
+                </div>
+                <br>
+                        <div class="kod">
+        <h1 style="text-align: start;margin: 0;">NAGŁÓWEK 1</h1>
+        <h2 style="text-align: start;color:black;">NAGŁÓWEK 2</h2>
+        <h3>NAGŁÓWEK 3</h3>
+        <h4>NAGŁÓWEK 4</h4>
+        <h5>NAGŁÓWEK 5</h5>
+        <h6>NAGŁÓWEK 6</h6>
+                </div>
+            
+            <h2>Czym są paragrafy?</h2>
+            <p>W html większość tekstów zapisywana jest za pomocą paragrafów. Możne je określić jako akapity ponieważ są to znaczniki blokowe kontenerowe.</p>
+            <div class="kod">
+                <pre><code>     
+&lt;paragraf 1&gt;
+&lt;paragraf 2&gt;                            
+                    </code></pre>    
+                </div>
+                <br>
+            <div class="kod">
+        <p style="padding: 0;">paragraf 1</p>
+        <p style="padding: 0;">paragraf 2</p>
+                </div>
+        </main>
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>

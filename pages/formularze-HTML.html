@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik do HTML i CSS</title>
+    <link rel="stylesheet" href="../CSS/baza.css">
+</head>
+<body>
+    <header>            
+        <div class="logo" id="gora">
+            <h2><span class="blue_text">&lt;</span>HTML<span class="blue_text">/</span>CSS<span class="blue_text">&gt;</span> Samouczek</h2>
+        </div>
+        <div class="lista_poziomo">
+            <ul>
+                <li><a href="../index.html">HTML</a></li>
+                <li><a href="main_CSS.html">CSS</a></li>
+                <li><a href="kurs_info.html">O kursie</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- gora strony -->
+    <div class="glowna">
+        <nav id="lista">
+            <details>
+                <summary>Podstawy HTML</summary>
+                <a href="Wazne_informacje-HTML.html">Ważne informacje</a>
+            </details>
+            <details>
+                <summary>Nagłówki</summary>
+                <a href="Paragrafy-HTML.html">Paragrafy i Nagłówki</a>
+                <a href="br_hr_HTML.html">Hr i Br</a>
+            </details>
+            <details>
+                <summary>Zdjęcia i Kotwice</summary>
+                <a href="Zdjecia-HTML.html">Zdjącia</a>
+                <a href="Kotwice-HTML.html">Kotwice</a>
+            </details>
+            <details>
+                <summary>Przekształcenia tekstu</summary>
+                <a href="przek-tekst-HTML.html">Przekształcanie tekstu cz.1</a>
+                <a href="przek-tekstu-2-HTML.html">Przekształcanie tekstu cz.2</a>
+            </details>
+            <details>
+                <summary>Cytaty</summary>
+                <a href="cytaty-HTMl.html">Cytaty</a>
+            </details>
+            <details>
+                <summary>Tabele</summary>
+                <a href="Tabele-HTML.html">tabele</a>
+            </details>
+            <details>
+                <summary>Listy</summary>
+                <a href="listy_HTML.html">Listy</a>
+            </details>
+            <details>
+                <summary>Definicje</summary>
+                <a href="definicje-HTML.html">Definicje</a>
+            </details>
+            <details>
+                <summary>Div</summary>
+                <a href="div-HTML.html">Div</a>
+            </details>
+            <details>
+                <summary>Span</summary>
+                <a href="span-HTML.html">Span</a>
+            </details>
+            <details>
+                <summary>Classy i Id</summary>
+                <a href="classy-id-HTML.html">Classy i Id</a>
+            </details>
+            <details>
+                <summary>Układ strony</summary>
+                <a href="uklady-HTML.html">Układ strony</a>
+            </details>
+            <details>
+                <summary>Figurecaption</summary>
+                <a href="figure-HTML.html">Figurecaption</a>
+            </details>
+            <details>
+                <summary>Znaczniki i Znaki specjalne</summary>
+                <a href="znaki-spec-HTML.html">Znaki specjalne</a>
+            </details>
+            <details>
+                <summary>Style</summary>
+                <a href="style-HTML.html">Style</a>
+            </details>
+            <details>
+                <summary>Inputy</summary>
+                <a href="formularze-HTML.html">Fromularze</a>
+                <a href="Input-Label-HTML.html">Input i Label</a>
+                <a href="fieldset-textarea-Html.html">fieldset i textarea</a>
+                <a href="listy-from-HTML.html">Listy</a>
+                <a href="button-HTML.html">Button</a>
+            </details>
+            <details>
+                <summary>Mapy odsyłaczy</summary>
+                <a href="mapa-odsylaczy-HTML.html">Mapy odsyłaczy</a>
+            </details>
+        </nav>
+        <main>
+    <h1>Formularze</h1>
+    <h2>Czym jest formularz?</h2>
+    <p>Formularz to element strony służący do zbierania danych od użytkownika - np. logowanie, rejestracja, wyszukiwarka czy ankieta. Tworzymy go znacznikiem &lt;form&gt;, a dane wysyłamy do serwera.</p>
+
+    <h2>Atrybuty znacznika &lt;form&gt;</h2>
+    <div class="kod">
+        <pre><code>
+&lt;form action="strona.php" method="POST"&gt;
+    ...
+&lt;/form&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <ul style="padding-left:20px;">
+            <li style="list-style-type:inherit;"><code>action=""</code> - adres strony do której wysyłane są dane</li>
+            <li style="list-style-type:inherit;"><code>method="GET"</code> - dane widoczne w adresie URL</li>
+            <li style="list-style-type:inherit;"><code>method="POST"</code> - dane ukryte, wysyłane w tle</li>
+            <li style="list-style-type:inherit;"><code>name=""</code> - nazwa formularza, identyfikuje go w kodzie</li>
+            <li style="list-style-type:inherit;"><code>autocomplete=""</code> - włącza lub wyłącza podpowiedzi przeglądarki</li>
+        </ul>
+    </div>
+
+    <br>
+    <h2>Atrybuty elementów wewnątrz formularza</h2>
+    <div class="kod">
+        <ul style="padding-left:20px;">
+            <li style="list-style-type:inherit;"><code>type=""</code> - definiuje jaki rodzaj inputa będziemy wykonywać</li>
+            <li style="list-style-type:inherit;"><code>name=""</code> - nazwa pola, wysyłana razem z wartością do serwera</li>
+            <li style="list-style-type:inherit;"><code>value=""</code> - domyślna wartość wpisana w polu</li>
+            <li style="list-style-type:inherit;"><code>placeholder=""</code> - szary podpowiedź widoczna gdy pole jest puste</li>
+            <li style="list-style-type:inherit;"><code>readonly</code> - pole widoczne ale nie można go edytować</li>
+            <li style="list-style-type:inherit;"><code>disabled</code> - pole zablokowane, nieaktywne i wyszarzone</li>
+            <li style="list-style-type:inherit;"><code>required</code> - pole obowiązkowe, formularz nie wyśle się bez niego</li>
+            <li style="list-style-type:inherit;"><code>maxlength=""</code> - maksymalna liczba znaków jaką można wpisać</li>
+            <li style="list-style-type:inherit;"><code>minlength=""</code> - minimalna liczba znaków jaką trzeba wpisać</li>
+            <li style="list-style-type:inherit;"><code>min=""</code> - minimalna wartość dla pól liczbowych i dat</li>
+            <li style="list-style-type:inherit;"><code>max=""</code> - maksymalna wartość dla pól liczbowych i dat</li>
+        </ul>
+    </div>
+    <br>
+    <h2>Przykład prostego formularza</h2>
+    <div class="kod">
+        <pre><code>
+&lt;form action="wyslij.php" method="POST"&gt;
+    &lt;input type="text" name="imie" placeholder="Wpisz imię" required&gt;
+    &lt;input type="email" name="email" placeholder="Wpisz email" required&gt;
+    &lt;input type="submit" value="Wyślij"&gt;
+&lt;/form&gt;
+        </code></pre>
+    </div>
+    <br>
+    <div class="kod">
+        <form style="display:flex; flex-direction:column; gap:10px; max-width:300px;">
+            <input type="text" placeholder="Wpisz imię" required style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+            <input type="email" placeholder="Wpisz email" required style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+            <input type="submit" value="Wyślij" style="padding:8px; background:#1a1a2e; color:white; border:none; border-radius:6px; cursor:pointer;">
+        </form>
+    </div>
+</main>
+
+    </div>
+    <footer>
+        <p>Strona stworzona przez Adriana Głowackiego</p>
+    </footer>
+</body>
+</html>
